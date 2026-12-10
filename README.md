@@ -1,35 +1,22 @@
-# BPR217 Ödev 1 — Sınıflar, Nesneler ve Kapsülleme
-
-**Öğrenci:** Eray Göğebakan  
-**Öğrenci No:** 250053431  
-**Depo:** `bpr217-odev1-250053431`
-
-## Kimlik bloğu
-
-Ödev PDF'sindeki kimlik bloğunu, etiketlerini değiştirmeden buraya ekle ve
-boş alanları doldur.
-
-## Proje
-
-Java ile hazırlanmıştır. Çözüm kodunu `src/Main.java` dosyasına ve ödevin
-gerektirdiği diğer sınıfları `src/` klasörüne ekle.
+# BPR 217 Ödev 1 – Sınıflar, Nesneler ve Kapsülleme
+- Ders Kodu: BPR 217
+- Ders Adı: Nesne Yönelimli Programlama
+- Dönem: 2026-2027 Güz
+- Öğretim Elemanı: Öğr. Gör. Hüseyin Umut Yüksel
+- Ödev No: 1
+- Ödev Adı: Sınıflar, Nesneler ve Kapsülleme
+- Öğrenci Adı Soyadı: Eray Göğebakan
+- Öğrenci No: 250053431
+- Program: Bilgisayar Programcılığı
+- GitHub Kullanıcı Adı: eraygbkn
+- GitHub Repo Linki: https://github.com/eraygbkn/bpr217-odev1-250053431
 
 ## Çalıştırma
 
-JDK 25 ile proje kök dizininde:
+IntelliJ IDEA'da projeyi açıp `src/Main.java` içindeki Run düğmesine basın.
+Alternatif olarak JDK kurulu proje kökünde şu komutları çalıştırın:
 
 ```powershell
 javac -encoding UTF-8 -d out src\*.java
 java -cp out Main
 ```
-
-Programın ilk çıktısı öğrenci ve ödev başlığı olmalıdır. Bu depo şu anda
-yalnızca başlangıç iskeletidir; çözümü ve PDF'deki kimlik bloğunu eklemeden
-teslim etme.
-
-## Rapor
-
-Rapor şablonunun kopyası `rapor/` klasöründedir. Raporu kendi çalışmana göre
-doldur; UML, soruların yanıtları, istenen ekran görüntüleri, karşılaşılan
-sorun ve doğru yapay zekâ kullanım beyanını ekle. Kimlik tablosundaki GitHub
-bağlantısına bu deponun gerçek, herkese açık URL'sini yaz.

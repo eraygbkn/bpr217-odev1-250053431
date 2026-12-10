@@ -14,7 +14,7 @@ public class Oda {
         if (kapasite < 1 || kapasite > 6) {
             throw new IllegalArgumentException("Oda kapasitesi 1 ile 6 arasinda olmalidir.");
         }
-        if (geceFiyati <= 0) {
+        if (!Double.isFinite(geceFiyati) || geceFiyati <= 0) {
             throw new IllegalArgumentException("Gece fiyati sifirdan buyuk olmalidir.");
         }
 
@@ -42,7 +42,7 @@ public class Oda {
 
     public void fiyatGuncelle(double yuzde) {
         double yeniFiyat = geceFiyati * (1 + yuzde / 100.0);
-        if (yeniFiyat <= 0) {
+        if (!Double.isFinite(yeniFiyat) || yeniFiyat <= 0) {
             throw new IllegalArgumentException("Guncellenen fiyat sifir veya daha kucuk olamaz.");
         }
         this.geceFiyati = yeniFiyat;
